@@ -1,0 +1,11 @@
+DAGs in the `ils-middleware` Airflow responds to messages posted to AWS [SQS service](https://aws.amazon.com/sqs/) using the [SQSSensor](https://airflow.apache.org/docs/apache-airflow/1.10.12/_api/airflow/contrib/sensors/aws_sqs_sensor/index.html). 
+
+## Current SQS Queues:
+
+Sinopia Development Environment:
+- Name: **cornell-ils**   URL: https://sqs.us-west-2.amazonaws.com/418214828013/cornell-ils
+- Name: **stanford-ils** URL: https://sqs.us-west-2.amazonaws.com/418214828013/stanford-ils
+
+Sinopia Stage Environment:
+- Name: **cornell-ils**   URL: https://sqs.us-west-2.amazonaws.com/742528315309/cornell-ils
+- Name: **stanford-ils** URL: https://sqs.us-west-2.amazonaws.com/742528315309/stanford-ils
