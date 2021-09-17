@@ -12,4 +12,6 @@ Sinopia Stage Environment:
 
 
 ## Setting up AWS Airflow Connection
+The credentials for connecting to the AWS SQS queue are set as an Airflow [Connectino](https://airflow.apache.org/docs/apache-airflow/stable/concepts/connections.html). This can be manually set through the UI but we should investigate retrieving theses credentials from our Vault instance. More information on the specific values that can be set are at [Amazon Web Services Connection](https://airflow.apache.org/docs/apache-airflow/1.10.12/howto/connection/aws.html). 
 
+Through the UI, the 
