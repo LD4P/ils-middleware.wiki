@@ -8,14 +8,14 @@ DAGs.
 - Name: **cornell-ils** URL: https://sqs.us-west-2.amazonaws.com/418214828013/cornell-ils
 - Name: **stanford-ils** URL: https://sqs.us-west-2.amazonaws.com/418214828013/stanford-ils
 - Airflow Variable:
-  - **key**: `sqs_dev`
+  - **key**: `SQS_DEV`
   - **value**: https://sqs.us-west-2.amazonaws.com/418214828013/
 
 ### Sinopia Stage Environment:
 - Name: **cornell-ils**   URL: https://sqs.us-west-2.amazonaws.com/742528315309/cornell-ils
 - Name: **stanford-ils** URL: https://sqs.us-west-2.amazonaws.com/742528315309/stanford-ils
 - Airflow Variable:
-  - **key**: `sqs_stage`
+  - **key**: `SQS_STAGE`
   - **value**: https://sqs.us-west-2.amazonaws.com/742528315309/s
 
 
