@@ -22,8 +22,10 @@ DAGs.
 ## Setting up AWS Airflow Connection
 The credentials for connecting to the AWS SQS queue are set as an Airflow [Connection](https://airflow.apache.org/docs/apache-airflow/stable/concepts/connections.html). This can be manually set through the UI but we should investigate retrieving theses credentials from our Vault instance. More information on the specific values that can be set are at [Amazon Web Services Connection](https://airflow.apache.org/docs/apache-airflow/1.10.12/howto/connection/aws.html). 
 
-Through the UI, the **Conn Type** should be set to *Amazon Web Services*, the **Login** should be set to *AWS access key ID*, 
-the **Password** to the *AWS secret access key*. 
+Through the UI, the following should be set:
+- **Conn Type**: `Amazon Web Services` 
+- **Login**: *AWS access key ID*, 
+- **Password**: *AWS secret access key*
 
 ![Screenshot of Add Connection in Airflow](aws-connection.png)
 
