@@ -3,7 +3,7 @@
 To use Symphony's Web Services in Airflow, we need to set-up an Airflow [HTTP](https://airflow.apache.org/docs/apache-airflow/stable/concepts/connections.html) Connection. 
 
 For example, setting a connection for Stanford Symphony's web services development server, the following fields need to be set:
-- **Conn Id**: stanford_symphony_dev
+- **Conn Id**: stanford_symphony_connection
 - **Conn Type**: HTTP
 - **Host**: `https://symws-dev.stanford.edu/symws/` (note the trailing slash)
 
