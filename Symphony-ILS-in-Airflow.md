@@ -12,6 +12,6 @@ For example, setting a connection for Stanford Symphony's web services developme
 ## Airflow Variables
 The Symphony login task requires to two Airflow Variables to be set (for the Symphony development server):
 
-- **symphony_app_id**: SINOPIA_DEV for development
-- **stanford_symphony_login**: (found in shard_configs)
-- **stanford_symphony_password**: (found in shard_configs)
+- **symphony_app_id**: `SINOPIA_DEV` for development
+- **stanford_symphony_login**: (found in shared_configs)
+- **stanford_symphony_password**: (found in shared_configs)
