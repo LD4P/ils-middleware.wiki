@@ -12,6 +12,7 @@ To successfully save a new `localAdminMetadata` back to the Sinopia, requires th
 
 ## Airflow Variables
 - **cognito_client_id**: Retrieve from AWS Cognito user pool for either Development, Stage, or Production environments
+- **marc_s3_bucket**: For development `sinopia-marc-development`
 - **rdf2marc_lambda**: For development `sinopia-rdf2marc-development`
 - **sinopia_env**: dev, stage, or prod
 - **sinopia_user**: ils_middleware
