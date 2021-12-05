@@ -5,7 +5,7 @@ To use Alma APIs in Airflow, we need to set-up an Airflow [HTTP](https://airflow
 For example, setting a connection for Penn's Alma Sandbox, the following fields need to be set:
 - **Conn Id**: penn_alma_connection
 - **Conn Type**: HTTP
-- **Host**: `https://api-na.hosted.exlibrisgroup.com/almaws/v1/bibs/test?apikey=`
+- **Host**: `https://api-na.hosted.exlibrisgroup.com/almaws/v1/bibs?`
 
 ## Airflow Variables
 The Alma POST task requires Airflow Variables to be set (for Penn's Alma Sandbox):
