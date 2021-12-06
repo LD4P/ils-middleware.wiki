@@ -10,5 +10,7 @@ For example, setting a connection for Penn's Alma Sandbox, the following fields 
 ## Airflow Variables
 The Alma POST task requires Airflow Variables to be set (for Penn's Alma Sandbox):
 
+- **import_profile_id**: (found in shared_configs)
 - **alma_sandbox_api_key**: (found in shared_configs)
 - **alma_prod_api_key**: (found in shared_configs)
+
