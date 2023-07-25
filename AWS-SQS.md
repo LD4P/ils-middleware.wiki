@@ -37,6 +37,4 @@ In the **Extra** field, we add a JSON string with the following field:
   "region_name": "us-west-2" 
 }
 ```
-
-![Screen shot of Extra field in Add Connection in Airflow](aws-connection-extra.png)
    
