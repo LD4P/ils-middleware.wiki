@@ -29,15 +29,12 @@ Through the UI, the following should be set:
 
 ![Screenshot of Add Connection in Airflow](aws-connection.png)
 
-In the **Extra** field, we add a JSON string with the following fields:
-- **role_arn**: "Value for the Role"
+In the **Extra** field, we add a JSON string with the following field:
 - **region_name**: "us-west-2", this shouldn't change
 
 ```json
 {
-  "role_arn": "{needs value of ECS ARN}",
   "region_name": "us-west-2" 
-
 }
 ```
 
