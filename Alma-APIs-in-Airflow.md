@@ -5,7 +5,7 @@ To use Alma APIs in Airflow, we need to set-up an Airflow [HTTP](https://airflow
 For example, setting a connection for Alma, the following fields need to be set:
 - **Conn Id**: penn_alma_connection
 - **Conn Type**: HTTP
-- **Host**: `{uri_region}/almaws/v1/bibs?`
+- **Host**: `{alma_uri_region}/almaws/v1/bibs?`
 
 ## Airflow Variables
 The Alma POST task requires Airflow Variables to be set:
