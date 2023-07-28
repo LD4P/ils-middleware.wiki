@@ -8,11 +8,10 @@ For example, setting a connection for Penn's Alma Sandbox, the following fields 
 - **Host**: `{uri_region}/almaws/v1/bibs?`
 
 ## Airflow Variables
-The Alma POST task requires Airflow Variables to be set (for Penn's Alma Sandbox):
+The Alma POST task requires Airflow Variables to be set:
 
 - **import_profile_id (optional)**: (found in shared_configs)
-- **alma_sandbox_api_key**: (found in shared_configs)
-- **alma_prod_api_key**: (found in shared_configs)
+- **alma_api_key**: (found in shared_configs)
 - **alma_uri_region**: (see below)
 
 ### Set one of the following for an Alma DAG variable of  
