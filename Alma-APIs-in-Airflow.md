@@ -10,8 +10,8 @@ For example, setting a connection for Alma, the following fields need to be set:
 ## Airflow Variables
 The Alma POST task requires Airflow Variables to be set:
 
-- **import_profile_id (optional)**: (found in shared_configs)
-- **alma_api_key**: (found in shared_configs)
+- **import_profile_id{_sinopia_group_id} (optional)**: (found in shared_configs)
+- **alma_api_key{_sinopia_group_id}**: (found in shared_configs)
 - **alma_uri_region**: (see below)
 
 ### Set one of the following for an Alma DAG variable of  
