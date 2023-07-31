@@ -18,10 +18,10 @@ The Alma POST task requires Airflow Variables to be set:
 
 - **import_profile_id{_sinopia_group_id} (optional)**: (found in shared_configs)
 - **alma_api_key{_sinopia_group_id}**: (found in shared_configs)
-- **alma_uri_region_na**: value: `https://api-na.hosted.exlibrisgroup.com`
-- **alma_uri_region_eu**: value: `https://api-eu.hosted.exlibrisgroup.com`
-- **alma_uri_region_ap**: value: `https://api-ap.hosted.exlibrisgroup.com`
-- **alma_uri_region_ca**: value: `https://api-ca.hosted.exlibrisgroup.com`
-- **alma_uri_region_cn**: value: `https://api-cn.hosted.exlibrisgroup.com.cn`
+- **alma_uri_region_na**: `https://api-na.hosted.exlibrisgroup.com`
+- **alma_uri_region_eu**: `https://api-eu.hosted.exlibrisgroup.com`
+- **alma_uri_region_ap**: `https://api-ap.hosted.exlibrisgroup.com`
+- **alma_uri_region_ca**: `https://api-ca.hosted.exlibrisgroup.com`
+- **alma_uri_region_cn**: `https://api-cn.hosted.exlibrisgroup.com.cn`
 ### Set one of the following for an Alma DAG variable of  
 
