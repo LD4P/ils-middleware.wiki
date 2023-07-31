@@ -3,7 +3,7 @@
 To use Alma APIs in Airflow, we need to set-up an Airflow [HTTP](https://airflow.apache.org/docs/apache-airflow/stable/concepts/connections.html) Connection. 
 
 For example, setting a connection for Alma, the following fields need to be set:
-- **Conn Id**: penn_alma_connection
+- **Conn Id**: {_sinopia_group_id}_alma_connection
 - **Conn Type**: HTTP
 - **Host**: `{alma_uri_region}/almaws/v1/bibs?`
 
