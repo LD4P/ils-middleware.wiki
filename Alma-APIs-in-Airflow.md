@@ -23,5 +23,4 @@ The Alma POST task requires Airflow Variables to be set:
 - **alma_uri_region_ap**: `https://api-ap.hosted.exlibrisgroup.com`
 - **alma_uri_region_ca**: `https://api-ca.hosted.exlibrisgroup.com`
 - **alma_uri_region_cn**: `https://api-cn.hosted.exlibrisgroup.com.cn`
-### Set one of the following for an Alma DAG variable of  
 
