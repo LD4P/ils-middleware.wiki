@@ -11,7 +11,7 @@ Select one host for your region:
 - **Host**: `https://api-eu.hosted.exlibrisgroup.com/almaws/v1/bibs?`
 - **Host**: `https://api-ap.hosted.exlibrisgroup.com/almaws/v1/bibs?`
 - **Host**: `https://api-ca.hosted.exlibrisgroup.com/almaws/v1/bibs?`
-- **Host**: `https://api-cn.hosted.exlibrisgroup.com/almaws/v1/bibs?`
+- **Host**: `https://api-cn.hosted.exlibrisgroup.com.cn/almaws/v1/bibs?`
 
 ## Airflow Variables
 The Alma POST task requires Airflow Variables to be set:
