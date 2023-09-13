@@ -3,7 +3,7 @@
 To use Alma APIs in Airflow, we need to set-up an Airflow [HTTP](https://airflow.apache.org/docs/apache-airflow/stable/concepts/connections.html) Connection. 
 
 For example, setting a connection for Alma, the following fields need to be set:
-- **Conn Id**: {_sinopia_group_id}_alma_connection
+- **Conn Id**: {sinopia_group_id}_alma_connection
 - **Conn Type**: HTTP
 
 Select one host for your region:
@@ -16,8 +16,11 @@ Select one host for your region:
 ## Airflow Variables
 The Alma POST task requires Airflow Variables to be set:
 
-- **import_profile_id{_sinopia_group_id} (optional)**: (found in shared_configs)
-- **alma_api_key{_sinopia_group_id}**: (found in shared_configs)
+- **import_profile_id_{sinopia_group_id} (optional)**: (found in shared_configs)
+- **alma_api_key_{sinopia_group_id}**: (found in shared_configs)
+- **alma_uri_region_{sinopia_group_id}**: (in shared_configs) 
+
+Regions include:
 - **alma_uri_region_na**: `https://api-na.hosted.exlibrisgroup.com`
 - **alma_uri_region_eu**: `https://api-eu.hosted.exlibrisgroup.com`
 - **alma_uri_region_ap**: `https://api-ap.hosted.exlibrisgroup.com`
