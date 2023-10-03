@@ -16,7 +16,6 @@ Select one host for your region:
 ## Airflow Variables
 The Alma POST task requires Airflow Variables to be set:
 
-- **import_profile_id_{sinopia_group_id} (optional)**: (found in shared_configs)
 - **alma_api_key_{sinopia_group_id}**: (found in shared_configs)
 - **alma_uri_region_{sinopia_group_id}**: (in shared_configs) 
 
